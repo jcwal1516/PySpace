@@ -6,9 +6,9 @@
       "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
     },
     {
-      "bytes": 343,
+      "bytes": 258,
       "path": ".github/dependabot.yml",
-      "sha256": "5a19730ffc21edc0a18d7dc6bb0effe782484538dc802a5193dd678be58ff368"
+      "sha256": "f3931ba2ee77a06775fb1f51fd3aea95e4a24824f47b3bc2abd5a8afb7582f43"
     },
     {
       "bytes": 2102,
@@ -23,12 +23,12 @@
     {
       "bytes": 1312,
       "path": ".github/workflows/live-r-parity.yml",
-      "sha256": "f3a7d430fb5ffba938784314eb1943e608007dd91b557a5181828e5cb5db1cfc"
+      "sha256": "7c446220d1b9dcdcdbab5a51ae5d6b42f2dbad1c96d6e730cab6bceb9fbc2c90"
     },
     {
       "bytes": 1729,
       "path": ".github/workflows/security.yml",
-      "sha256": "31a10dbfe8d094d06485963342ad9dfd805e501f01a703f9564805e052fdd66a"
+      "sha256": "d93ce7214db33c4d1c2e0501802a12b1ee749a1ca15f67597ab5b016a6cc317a"
     },
     {
       "bytes": 354,
@@ -46,9 +46,9 @@
       "sha256": "76ab31d14d2890d75b71e8ca28840bfce47e3dadea46285fcf5b051deb24a2f3"
     },
     {
-      "bytes": 892,
+      "bytes": 907,
       "path": "CONTRIBUTING.md",
-      "sha256": "19cc2fc56cab1bb6c742e9ed3699ea6e0da9d7526a907dc523597743c0db9453"
+      "sha256": "7338a22cbfddfd1d846a202624cc12faa7669b737462fc6819998e7d4adc3650"
     },
     {
       "bytes": 5575,
@@ -576,9 +576,9 @@
       "sha256": "24b08598bf17a004f998b4d1389924ad21e150377f11af3419e6bccd162d20d7"
     },
     {
-      "bytes": 8152,
+      "bytes": 7912,
       "path": "tests/test_release_artifacts.py",
-      "sha256": "99ea9ed1e2f14a06783fe6845b145c710a402148c79d49671dd4b5f6f61a05f3"
+      "sha256": "39708d8c2739d5e33654c915c9cf852b8291a6189cc3b61cb789117f1b37a3d4"
     },
     {
       "bytes": 2105,

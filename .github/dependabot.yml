@@ -9,9 +9,6 @@ updates:
     schedule:
       interval: weekly
     groups:
-      codeql:
+      actions:
         patterns:
-          - "github/codeql-action/*"
-      r-actions:
-        patterns:
-          - "r-lib/actions/*"
+          - "*"

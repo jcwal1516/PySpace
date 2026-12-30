@@ -177,21 +177,21 @@ def test_dependency_inventory_check_is_declaration_based_and_requires_resolution
     assert any("resolved version or license" in finding for finding in validate_inventory(pyproject, inventory))
 
 
-def test_codeql_actions_share_a_pin_and_dependabot_update_group() -> None:
+def test_codeql_actions_share_a_pin() -> None:
     workflow = (ROOT / ".github" / "workflows" / "security.yml").read_text(encoding="utf-8")
     pins = re.findall(r"uses: github/codeql-action/(?:init|analyze)@([0-9a-f]{40})", workflow)
     assert len(pins) == 2
     assert pins[0] == pins[1]
-    dependabot = (ROOT / ".github" / "dependabot.yml").read_text(encoding="utf-8")
-    actions = dependabot.split("package-ecosystem: github-actions", 1)[1]
-    assert 'groups:\n      codeql:\n        patterns:\n          - "github/codeql-action/*"' in actions
 
 
-def test_r_actions_share_a_pin_and_dependabot_update_group() -> None:
+def test_r_actions_share_a_pin() -> None:
     workflow = (ROOT / ".github" / "workflows" / "live-r-parity.yml").read_text(encoding="utf-8")
     pins = re.findall(r"uses: r-lib/actions/(?:setup-r|setup-r-dependencies)@([0-9a-f]{40})", workflow)
     assert len(pins) == 2
     assert pins[0] == pins[1]
+
+
+def test_dependabot_groups_all_github_actions_together() -> None:
     dependabot = (ROOT / ".github" / "dependabot.yml").read_text(encoding="utf-8")
     actions = dependabot.split("package-ecosystem: github-actions", 1)[1]
-    assert 'r-actions:\n        patterns:\n          - "r-lib/actions/*"' in actions
+    assert re.search(r'groups:\n      [\w-]+:\n        patterns:\n          - "\*"', actions)
